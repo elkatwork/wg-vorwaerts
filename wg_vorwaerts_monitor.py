@@ -12,8 +12,8 @@ HA_TOKEN = os.environ.get("HA_TOKEN", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJp
 HA_NOTIFY_SERVICE = os.environ.get("HA_NOTIFY_SERVICE", "notify.mobile_app_your_device")
 
 # Telegram notification config (set these as env vars)
-TELEGRAM_BOT_TOKEN = os.environ.get("8100938756:AAGspUilImbZT7cTxsIXy8F5SOfhRQe9YV0")
-TELEGRAM_CHAT_ID = os.environ.get("332768312")
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "8100938756:AAGspUilImbZT7cTxsIXy8F5SOfhRQe9YV0")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "332768312")
 TELEGRAM_API_URL = os.environ.get("TELEGRAM_API_URL", "https://api.telegram.org")
 
 
