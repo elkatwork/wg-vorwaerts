@@ -84,7 +84,7 @@ def main():
         else:
             print("Could not determine page state.")
         last_present = present
-        time.sleep(300)  # 5 minutes
+        time.sleep(1800)  # 30 minutes
 
 
 if __name__ == "__main__":

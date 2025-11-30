@@ -102,7 +102,7 @@ Notifications are delivered via:
     4. Else (`present is None`):
        - Prints `"Could not determine page state."`.
     5. Updates `last_present = present`.
-    6. Sleeps for 300 seconds (5 minutes) using `time.sleep(300)`.
+    6. Sleeps for 1800 seconds (30 minutes) using `time.sleep(1800)`.
 - **Startup**:
   - When executed as a script (`if __name__ == "__main__"`), `main()` is called.
 
